@@ -21,17 +21,20 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">Claude Continue · Last updated December 13, 2026</p>
-    <p>Claude Continue runs locally in your browser. This policy explains what the extension accesses and stores.</p>
+    <p class="updated">Claude Continue · Last updated December 18, 2026</p>
+    <p>Claude Continue monitors Claude locally in your browser. This policy explains what the extension accesses, stores, and shares.</p>
 
     <h2>Information the extension accesses</h2>
-    <p>On claude.ai, the extension checks visible page text for usage-limit notices, evidence of interrupted work, and related Retry or Continue controls. This local check can include text visible in a conversation. The popup displays open Claude tab titles and, when available, the reset time displayed by Claude. The extension can activate an available Retry or Continue control in an eligible conversation.</p>
+    <p>On claude.ai, the extension checks visible page text for usage-limit notices, evidence of interrupted work, and related controls. This local check can include text visible in a conversation. The popup displays open Claude tab titles and reset times when Claude provides them. After an observed reset, the extension can activate a button Claude places where the pause appeared. If there is no resume control and the chat’s message box is empty, the extension can send the fixed message “Continue” to Claude.</p>
 
     <h2>Information stored</h2>
-    <p>Chrome's local extension storage holds the global setting and per-tab preferences linked to random tab identifiers. Monitoring status and reset times are kept in Chrome's in-memory extension storage for the browser session. The extension uses browser tab session storage for a random identifier and a conversation path marker to prevent duplicate resume clicks. It does not retain prompts, responses, or tab titles in extension storage.</p>
+    <p>Chrome’s local extension storage holds the global setting. Per-tab overrides, monitoring status, and reset times are kept in Chrome’s in-memory extension storage for the browser session. The extension stores a conversation path and reset time there to prevent duplicate attempts to resume the same conversation across tabs after the pause clears. Browser tab session storage holds an action marker for duplicate clicks. Prompts, responses, drafts, and tab titles are not retained in extension storage.</p>
 
     <h2>Sharing and analytics</h2>
-    <p>The extension does not transmit page content, conversation data, or monitoring status to the publisher or third parties. There is no advertising, analytics, or tracking code. Claude handles actions in the Claude tab as part of its service. Selecting Donate Now opens the publisher’s Razorpay payment page, which is governed by Razorpay’s privacy policy.</p>
+    <p>The fixed “Continue” message is sent to Claude in the existing conversation through its normal chat interface. The publisher receives no page content, conversation data, or monitoring status. Selecting Donate Now opens the publisher’s Razorpay payment page, which is governed by Razorpay’s privacy policy.</p>
+    <p>If you choose to share usage analytics, Claude Continue reports popup opens and requests to resume a chat. A report contains the type of event, a randomly generated identifier stored on your device, and the extension version. The publisher’s server, hosted by Cloudflare, receives the event and forwards it to Google Analytics for aggregate reporting on Auto Continue. The analytics payload contains no chat content, page URLs, tab titles, or account details. It is used to improve the extension and advertising use is disabled.</p>
+    <p>Usage analytics are optional and off by default. You can turn them off at any time in the popup. Turning them off deletes the local analytics identifier and stops new reports. It does not remove events already sent.</p>
+    <p>Claude Continue handles information it receives from Google APIs in accordance with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store Limited Use policy</a>.</p>
 
     <h2>Permissions</h2>
     <ul>
@@ -46,7 +49,6 @@
 
     <h2>Contact</h2>
     <p>For privacy questions, email <a href="mailto:support@amanguliani.tech">support@amanguliani.tech</a>.</p>
-    <p>Claude Continue handles user data in accordance with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
   </main>
 </body>
 </html>
